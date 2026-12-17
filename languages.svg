@@ -134,7 +134,7 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #dea584; 
-  width: 89.950%;
+  width: 89.938%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
   width: 2.337%;
@@ -169,14 +169,14 @@ div.ellipsis {
   background-color: #555555; 
   width: 0.071%;
 " class="progress-item"></span><span style="
+  background-color: #012456; 
+  width: 0.041%;
+" class="progress-item"></span><span style="
   background-color: #7e7eff; 
   width: 0.041%;
 " class="progress-item"></span><span style="
   background-color: #427819; 
   width: 0.029%;
-" class="progress-item"></span><span style="
-  background-color: #012456; 
-  width: 0.028%;
 " class="progress-item"></span><span style="
   background-color: #384d54; 
   width: 0.027%;
@@ -203,7 +203,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Rust</span>
-  <span class="percent">89.95%</span>
+  <span class="percent">89.94%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -385,6 +385,22 @@ div.ellipsis {
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
+      style="fill: #012456;" 
+      viewBox="0 0 16 16" 
+      version="1.1" 
+      width="16" 
+      height="16"
+  ><path 
+      fill-rule="evenodd" 
+      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
+  ></path></svg>
+  <span class="lang">PowerShell</span>
+  <span class="percent">0.04%</span>
+</li>
+<li style="animation-delay: 2100ms;">
+  <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      class="octicon"
       style="fill: #7e7eff;" 
       viewBox="0 0 16 16" 
       version="1.1" 
@@ -397,7 +413,7 @@ div.ellipsis {
   <span class="lang">Nix</span>
   <span class="percent">0.04%</span>
 </li>
-<li style="animation-delay: 2100ms;">
+<li style="animation-delay: 2250ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -411,22 +427,6 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Makefile</span>
-  <span class="percent">0.03%</span>
-</li>
-<li style="animation-delay: 2250ms;">
-  <svg 
-      xmlns="http://www.w3.org/2000/svg" 
-      class="octicon"
-      style="fill: #012456;" 
-      viewBox="0 0 16 16" 
-      version="1.1" 
-      width="16" 
-      height="16"
-  ><path 
-      fill-rule="evenodd" 
-      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
-  ></path></svg>
-  <span class="lang">PowerShell</span>
   <span class="percent">0.03%</span>
 </li>
 <li style="animation-delay: 2400ms;">
